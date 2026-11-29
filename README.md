@@ -1,5 +1,4 @@
 - 👋 Oi, eu me chamo Kauan
-- 👀 Estou interessado em criar jogos no futuro
 - 😄 Pronomes Ele/Dele
 
 <!---
